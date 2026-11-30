@@ -18,9 +18,9 @@ android {
     signingConfigs {
         create("fixa") {
             storeFile = file("chave.keystore")
-            storePassword = "gravador123"
-            keyAlias = "gravador"
-            keyPassword = "gravador123"
+            storePassword = "senha123"
+            keyAlias = "senha"
+            keyPassword = "senha123"
         }
     }
 
